@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro - Feria Académica 2025</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Feria Académica 2025</a>
+      <nav class="main-nav">
+        <a href="carreras.html">Programas</a>
+        <a href="charlas.html">Charlas</a>
+        <a href="registro.html" class="cta">Registro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Formulario de Registro</h1>
+    <form class="form" action="#" method="post" novalidate>
+      <fieldset>
+        <legend>Datos personales</legend>
+
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" required>
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel">
+
+        <label for="programa">Interesado en</label>
+        <select id="programa" name="programa" required>
+          <option value="">Selecciona un programa</option>
+          <option>Ingeniería de Sistemas</option>
+          <option>Ingeniería Industrial</option>
+          <option>Arquitectura</option>
+          <option>Administración de Empresas</option>
+        </select>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferencias</legend>
+        <label>
+          <input type="checkbox" name="news" value="si"> Deseo recibir información
+        </label>
+        <label for="comentarios">Comentarios</label>
+        <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Enviar registro</button>
+        <a href="index.html" class="btn btn-secondary">Cancelar</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Universidad Tecnológica — Feria Académica 2025</p>
+    </div>
+  </footer>
+</body>
+</html>
